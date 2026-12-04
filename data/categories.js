@@ -11,7 +11,7 @@ RA.CATEGORIES = [
   { id: "main",      en: "Main Dishes", ja: "メインディッシュ", count: 35, folder: "main", photosReady: true },
   { id: "fast-food", en: "Fast Food",   ja: "ファストフード",   count: 15, folder: "fast-food", photosReady: false },
   { id: "sides",     en: "Side Dishes", ja: "サイドメニュー",   count: 12, folder: "sides", photosReady: true },
-  { id: "soups",     en: "Soups",       ja: "スープ",           count: 8,  folder: "soups", photosReady: false },
+  { id: "soups",     en: "Soups",       ja: "スープ",           count: 8,  folder: "soups", photosReady: true },
   { id: "drinks",    en: "Drinks",      ja: "ドリンク",         count: 15, folder: "drinks", photosReady: false },
   { id: "desserts",  en: "Desserts",    ja: "デザート",         count: 15, folder: "desserts", photosReady: false },
   { id: "sets",      en: "Set Meals",   ja: "セットメニュー",   count: 10, folder: "sets", photosReady: false }
