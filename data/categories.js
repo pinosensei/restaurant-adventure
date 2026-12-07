@@ -14,5 +14,5 @@ RA.CATEGORIES = [
   { id: "soups",     en: "Soups",       ja: "スープ",           count: 8,  folder: "soups", photosReady: true },
   { id: "drinks",    en: "Drinks",      ja: "ドリンク",         count: 15, folder: "drinks", photosReady: true },
   { id: "desserts",  en: "Desserts",    ja: "デザート",         count: 15, folder: "desserts", photosReady: true },
-  { id: "sets",      en: "Set Meals",   ja: "セットメニュー",   count: 10, folder: "sets", photosReady: false }
+  { id: "sets",      en: "Set Meals",   ja: "セットメニュー",   count: 10, folder: "sets", photosReady: true }
 ];
