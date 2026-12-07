@@ -9,7 +9,7 @@ window.RA = window.RA || {};
 
 RA.CATEGORIES = [
   { id: "main",      en: "Main Dishes", ja: "メインディッシュ", count: 35, folder: "main", photosReady: true },
-  { id: "fast-food", en: "Fast Food",   ja: "ファストフード",   count: 15, folder: "fast-food", photosReady: false },
+  { id: "fast-food", en: "Fast Food",   ja: "ファストフード",   count: 15, folder: "fast-food", photosReady: true },
   { id: "sides",     en: "Side Dishes", ja: "サイドメニュー",   count: 12, folder: "sides", photosReady: true },
   { id: "soups",     en: "Soups",       ja: "スープ",           count: 8,  folder: "soups", photosReady: true },
   { id: "drinks",    en: "Drinks",      ja: "ドリンク",         count: 15, folder: "drinks", photosReady: true },
