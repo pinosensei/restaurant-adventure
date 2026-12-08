@@ -63,6 +63,7 @@ RA.WORLD = (function () {
   var items = [
   {
     "id": "world-ph-01",
+    "image": "images/world/ph/world-ph-01.webp",
     "countryId": "ph",
     "en": "Chicken Adobo",
     "ja": "チキンアドボ",
@@ -73,6 +74,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-02",
+    "image": "images/world/ph/world-ph-02.webp",
     "countryId": "ph",
     "en": "Pork Sinigang",
     "ja": "豚肉のシニガン",
@@ -83,6 +85,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-03",
+    "image": "images/world/ph/world-ph-03.webp",
     "countryId": "ph",
     "en": "Sisig",
     "ja": "シシグ",
@@ -93,6 +96,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-04",
+    "image": "images/world/ph/world-ph-04.webp",
     "countryId": "ph",
     "en": "Pancit Bihon",
     "ja": "パンシット・ビーフン",
@@ -103,6 +107,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-05",
+    "image": "images/world/ph/world-ph-05.webp",
     "countryId": "ph",
     "en": "Lumpiang Shanghai",
     "ja": "ルンピアン・シャンハイ（春巻き）",
@@ -113,6 +118,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-06",
+    "image": "images/world/ph/world-ph-06.webp",
     "countryId": "ph",
     "en": "Chicken Inasal",
     "ja": "チキンイナサル",
@@ -123,6 +129,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-07",
+    "image": "images/world/ph/world-ph-07.webp",
     "countryId": "ph",
     "en": "Kare-Kare",
     "ja": "カレカレ",
@@ -133,6 +140,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-08",
+    "image": "images/world/ph/world-ph-08.webp",
     "countryId": "ph",
     "en": "Lechon",
     "ja": "レチョン",
@@ -143,6 +151,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-09",
+    "image": "images/world/ph/world-ph-09.webp",
     "countryId": "ph",
     "en": "Halo-halo",
     "ja": "ハロハロ",
@@ -153,6 +162,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-ph-10",
+    "image": "images/world/ph/world-ph-10.webp",
     "countryId": "ph",
     "en": "Leche Flan",
     "ja": "レチェフラン（カラメルプリン）",
@@ -163,6 +173,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-01",
+    "image": "images/world/kr/world-kr-01.webp",
     "countryId": "kr",
     "en": "Bibimbap",
     "ja": "ビビンバ",
@@ -173,6 +184,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-02",
+    "image": "images/world/kr/world-kr-02.webp",
     "countryId": "kr",
     "en": "Bulgogi",
     "ja": "プルコギ",
@@ -183,6 +195,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-03",
+    "image": "images/world/kr/world-kr-03.webp",
     "countryId": "kr",
     "en": "Tteokbokki",
     "ja": "トッポッキ",
@@ -193,6 +206,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-04",
+    "image": "images/world/kr/world-kr-04.webp",
     "countryId": "kr",
     "en": "Gimbap",
     "ja": "キンパ",
@@ -203,6 +217,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-05",
+    "image": "images/world/kr/world-kr-05.webp",
     "countryId": "kr",
     "en": "Japchae",
     "ja": "チャプチェ",
@@ -213,6 +228,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-06",
+    "image": "images/world/kr/world-kr-06.webp",
     "countryId": "kr",
     "en": "Kimchi Jjigae",
     "ja": "キムチチゲ",
@@ -223,6 +239,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-07",
+    "image": "images/world/kr/world-kr-07.webp",
     "countryId": "kr",
     "en": "Korean Fried Chicken",
     "ja": "韓国風フライドチキン",
@@ -233,6 +250,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-08",
+    "image": "images/world/kr/world-kr-08.webp",
     "countryId": "kr",
     "en": "Kimchi",
     "ja": "キムチ",
@@ -243,6 +261,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-09",
+    "image": "images/world/kr/world-kr-09.webp",
     "countryId": "kr",
     "en": "Bingsu",
     "ja": "ピンス（韓国風かき氷）",
@@ -253,6 +272,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-kr-10",
+    "image": "images/world/kr/world-kr-10.webp",
     "countryId": "kr",
     "en": "Hotteok",
     "ja": "ホットク",
@@ -263,6 +283,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-01",
+    "image": "images/world/cn/world-cn-01.webp",
     "countryId": "cn",
     "en": "Peking Duck",
     "ja": "北京ダック",
@@ -273,6 +294,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-02",
+    "image": "images/world/cn/world-cn-02.webp",
     "countryId": "cn",
     "en": "Mapo Tofu",
     "ja": "麻婆豆腐",
@@ -283,6 +305,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-03",
+    "image": "images/world/cn/world-cn-03.webp",
     "countryId": "cn",
     "en": "Kung Pao Chicken",
     "ja": "宮保鶏丁（鶏肉とピーナッツの炒め物）",
@@ -293,6 +316,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-04",
+    "image": "images/world/cn/world-cn-04.webp",
     "countryId": "cn",
     "en": "Jiaozi",
     "ja": "餃子",
@@ -303,6 +327,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-05",
+    "image": "images/world/cn/world-cn-05.webp",
     "countryId": "cn",
     "en": "Xiaolongbao",
     "ja": "小籠包",
@@ -313,6 +338,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-06",
+    "image": "images/world/cn/world-cn-06.webp",
     "countryId": "cn",
     "en": "Char Siu",
     "ja": "広東風チャーシュー",
@@ -323,6 +349,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-07",
+    "image": "images/world/cn/world-cn-07.webp",
     "countryId": "cn",
     "en": "Dan Dan Noodles",
     "ja": "担担麺",
@@ -333,6 +360,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-08",
+    "image": "images/world/cn/world-cn-08.webp",
     "countryId": "cn",
     "en": "Scallion Pancake",
     "ja": "葱油餅（青ねぎの薄焼き）",
@@ -343,6 +371,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-09",
+    "image": "images/world/cn/world-cn-09.webp",
     "countryId": "cn",
     "en": "Tangyuan",
     "ja": "湯円（もち米の団子）",
@@ -353,6 +382,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-cn-10",
+    "image": "images/world/cn/world-cn-10.webp",
     "countryId": "cn",
     "en": "Sesame Balls",
     "ja": "ごま団子",
@@ -363,6 +393,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-01",
+    "image": "images/world/th/world-th-01.webp",
     "countryId": "th",
     "en": "Pad Thai",
     "ja": "パッタイ",
@@ -373,6 +404,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-02",
+    "image": "images/world/th/world-th-02.webp",
     "countryId": "th",
     "en": "Tom Yum Goong",
     "ja": "トムヤムクン",
@@ -383,6 +415,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-03",
+    "image": "images/world/th/world-th-03.webp",
     "countryId": "th",
     "en": "Green Curry",
     "ja": "グリーンカレー",
@@ -393,6 +426,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-04",
+    "image": "images/world/th/world-th-04.webp",
     "countryId": "th",
     "en": "Pad Kra Pao",
     "ja": "ガパオライス",
@@ -403,6 +437,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-05",
+    "image": "images/world/th/world-th-05.webp",
     "countryId": "th",
     "en": "Som Tam",
     "ja": "ソムタム（青パパイヤサラダ）",
@@ -413,6 +448,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-06",
+    "image": "images/world/th/world-th-06.webp",
     "countryId": "th",
     "en": "Chicken Satay",
     "ja": "チキンサテー",
@@ -423,6 +459,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-07",
+    "image": "images/world/th/world-th-07.webp",
     "countryId": "th",
     "en": "Khao Soi",
     "ja": "カオソーイ",
@@ -433,6 +470,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-08",
+    "image": "images/world/th/world-th-08.webp",
     "countryId": "th",
     "en": "Massaman Curry",
     "ja": "マッサマンカレー",
@@ -443,6 +481,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-09",
+    "image": "images/world/th/world-th-09.webp",
     "countryId": "th",
     "en": "Mango Sticky Rice",
     "ja": "マンゴースティッキーライス",
@@ -453,6 +492,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-th-10",
+    "image": "images/world/th/world-th-10.webp",
     "countryId": "th",
     "en": "Khanom Krok",
     "ja": "カノムクロック（ココナッツ菓子）",
@@ -463,6 +503,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-01",
+    "image": "images/world/in/world-in-01.webp",
     "countryId": "in",
     "en": "Chicken Biryani",
     "ja": "チキンビリヤニ",
@@ -473,6 +514,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-02",
+    "image": "images/world/in/world-in-02.webp",
     "countryId": "in",
     "en": "Butter Chicken",
     "ja": "バターチキン",
@@ -483,6 +525,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-03",
+    "image": "images/world/in/world-in-03.webp",
     "countryId": "in",
     "en": "Masala Dosa",
     "ja": "マサラドーサ",
@@ -493,6 +536,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-04",
+    "image": "images/world/in/world-in-04.webp",
     "countryId": "in",
     "en": "Chana Masala",
     "ja": "チャナマサラ（ひよこ豆のカレー）",
@@ -503,6 +547,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-05",
+    "image": "images/world/in/world-in-05.webp",
     "countryId": "in",
     "en": "Palak Paneer",
     "ja": "パラクパニール",
@@ -513,6 +558,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-06",
+    "image": "images/world/in/world-in-06.webp",
     "countryId": "in",
     "en": "Vegetable Samosa",
     "ja": "野菜サモサ",
@@ -523,6 +569,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-07",
+    "image": "images/world/in/world-in-07.webp",
     "countryId": "in",
     "en": "Garlic Naan",
     "ja": "ガーリックナン",
@@ -533,6 +580,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-08",
+    "image": "images/world/in/world-in-08.webp",
     "countryId": "in",
     "en": "Idli with Sambar",
     "ja": "イドゥリとサンバル",
@@ -543,6 +591,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-09",
+    "image": "images/world/in/world-in-09.webp",
     "countryId": "in",
     "en": "Gulab Jamun",
     "ja": "グラブジャムン",
@@ -553,6 +602,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-in-10",
+    "image": "images/world/in/world-in-10.webp",
     "countryId": "in",
     "en": "Jalebi",
     "ja": "ジャレビ",
@@ -563,6 +613,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-01",
+    "image": "images/world/us/world-us-01.webp",
     "countryId": "us",
     "en": "Cheeseburger",
     "ja": "チーズバーガー",
@@ -573,6 +624,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-02",
+    "image": "images/world/us/world-us-02.webp",
     "countryId": "us",
     "en": "Buffalo Wings",
     "ja": "バッファローウィング",
@@ -583,6 +635,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-03",
+    "image": "images/world/us/world-us-03.webp",
     "countryId": "us",
     "en": "Mac and Cheese",
     "ja": "マカロニ＆チーズ",
@@ -593,6 +646,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-04",
+    "image": "images/world/us/world-us-04.webp",
     "countryId": "us",
     "en": "Barbecue Ribs",
     "ja": "バーベキューリブ",
@@ -603,6 +657,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-05",
+    "image": "images/world/us/world-us-05.webp",
     "countryId": "us",
     "en": "Lobster Roll",
     "ja": "ロブスターロール",
@@ -613,6 +668,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-06",
+    "image": "images/world/us/world-us-06.webp",
     "countryId": "us",
     "en": "New England Clam Chowder",
     "ja": "ニューイングランド風クラムチャウダー",
@@ -623,6 +679,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-07",
+    "image": "images/world/us/world-us-07.webp",
     "countryId": "us",
     "en": "Pulled Pork Sandwich",
     "ja": "プルドポークサンド",
@@ -633,6 +690,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-08",
+    "image": "images/world/us/world-us-08.webp",
     "countryId": "us",
     "en": "Corn Dog",
     "ja": "アメリカンドッグ",
@@ -643,6 +701,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-09",
+    "image": "images/world/us/world-us-09.webp",
     "countryId": "us",
     "en": "Apple Pie",
     "ja": "アップルパイ",
@@ -653,6 +712,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-us-10",
+    "image": "images/world/us/world-us-10.webp",
     "countryId": "us",
     "en": "New York Cheesecake",
     "ja": "ニューヨークチーズケーキ",
@@ -663,6 +723,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-01",
+    "image": "images/world/es/world-es-01.webp",
     "countryId": "es",
     "en": "Paella Valenciana",
     "ja": "パエリア・バレンシアーナ",
@@ -673,6 +734,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-02",
+    "image": "images/world/es/world-es-02.webp",
     "countryId": "es",
     "en": "Tortilla Española",
     "ja": "スペイン風オムレツ",
@@ -683,6 +745,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-03",
+    "image": "images/world/es/world-es-03.webp",
     "countryId": "es",
     "en": "Gazpacho",
     "ja": "ガスパチョ",
@@ -693,6 +756,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-04",
+    "image": "images/world/es/world-es-04.webp",
     "countryId": "es",
     "en": "Patatas Bravas",
     "ja": "パタタス・ブラバス",
@@ -703,6 +767,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-05",
+    "image": "images/world/es/world-es-05.webp",
     "countryId": "es",
     "en": "Gambas al Ajillo",
     "ja": "エビのアヒージョ",
@@ -713,6 +778,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-06",
+    "image": "images/world/es/world-es-06.webp",
     "countryId": "es",
     "en": "Croquetas de Jamón",
     "ja": "生ハムのクロケッタ",
@@ -723,6 +789,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-07",
+    "image": "images/world/es/world-es-07.webp",
     "countryId": "es",
     "en": "Pulpo a la Gallega",
     "ja": "ガリシア風タコ",
@@ -733,6 +800,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-08",
+    "image": "images/world/es/world-es-08.webp",
     "countryId": "es",
     "en": "Cocido Madrileño",
     "ja": "コシード・マドリレーニョ",
@@ -743,6 +811,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-09",
+    "image": "images/world/es/world-es-09.webp",
     "countryId": "es",
     "en": "Churros with Chocolate",
     "ja": "チュロスとホットチョコレート",
@@ -753,6 +822,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-es-10",
+    "image": "images/world/es/world-es-10.webp",
     "countryId": "es",
     "en": "Crema Catalana",
     "ja": "クレマ・カタラナ",
@@ -763,6 +833,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-01",
+    "image": "images/world/it/world-it-01.webp",
     "countryId": "it",
     "en": "Margherita Pizza",
     "ja": "マルゲリータピザ",
@@ -773,6 +844,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-02",
+    "image": "images/world/it/world-it-02.webp",
     "countryId": "it",
     "en": "Spaghetti Carbonara",
     "ja": "スパゲッティ・カルボナーラ",
@@ -783,6 +855,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-03",
+    "image": "images/world/it/world-it-03.webp",
     "countryId": "it",
     "en": "Porcini Risotto",
     "ja": "ポルチーニのリゾット",
@@ -793,6 +866,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-04",
+    "image": "images/world/it/world-it-04.webp",
     "countryId": "it",
     "en": "Lasagna Bolognese",
     "ja": "ラザニア・ボロネーゼ",
@@ -803,6 +877,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-05",
+    "image": "images/world/it/world-it-05.webp",
     "countryId": "it",
     "en": "Basil Pesto Gnocchi",
     "ja": "バジルペーストのニョッキ",
@@ -813,6 +888,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-06",
+    "image": "images/world/it/world-it-06.webp",
     "countryId": "it",
     "en": "Caprese Salad",
     "ja": "カプレーゼ",
@@ -823,6 +899,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-07",
+    "image": "images/world/it/world-it-07.webp",
     "countryId": "it",
     "en": "Arancini",
     "ja": "アランチーニ（ライスコロッケ）",
@@ -833,6 +910,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-08",
+    "image": "images/world/it/world-it-08.webp",
     "countryId": "it",
     "en": "Bruschetta",
     "ja": "ブルスケッタ",
@@ -843,6 +921,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-09",
+    "image": "images/world/it/world-it-09.webp",
     "countryId": "it",
     "en": "Tiramisu",
     "ja": "ティラミス",
@@ -853,6 +932,7 @@ RA.WORLD = (function () {
   },
   {
     "id": "world-it-10",
+    "image": "images/world/it/world-it-10.webp",
     "countryId": "it",
     "en": "Gelato",
     "ja": "ジェラート",
