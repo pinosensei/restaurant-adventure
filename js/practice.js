@@ -23,7 +23,7 @@ RA.practice = (function () {
 
   /* "a steak" / "two steaks" */
   function phrase(id, qty) {
-    var g = RA.GRAMMAR[id];
+    var g = RA.GRAMMAR[id] || RA.WORLD.grammar[id];
     if (!g) return null;
     return qty === 1 ? g.one : numberWord(qty) + " " + g.many;
   }

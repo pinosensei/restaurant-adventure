@@ -1,0 +1,40 @@
+/* World Menu styles only; existing category cards are unchanged. */
+.world-nav[hidden], #cardGrid[hidden] { display: none !important; }
+.world-nav { margin: 2px 0 18px; }
+.world-intro { margin: 0 0 16px; font-size: .96rem; color: #524b45; }
+.world-intro .ja { font-size: .8rem; margin-top: 3px; }
+.world-country-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,140px),1fr)); gap: 11px; }
+.world-sea { --world-cream:#e7f1fc; --world-edge:#b6d3ec; --world-ink:#233f62; --world-white:#f9fcff; }
+.world-rose { --world-cream:#f8e7eb; --world-edge:#e8bcc7; --world-ink:#632f45; --world-white:#fff9fa; }
+.world-mango { --world-cream:#fbefd8; --world-edge:#edce9b; --world-ink:#63421c; --world-white:#fffdf6; }
+.world-leaf { --world-cream:#e8f1e5; --world-edge:#bad1b5; --world-ink:#344c32; --world-white:#fbfff9; }
+.world-country {
+  min-width: 0; min-height: 116px; padding: 11px 12px; border-radius: 15px;
+  border: 1px solid var(--world-edge); background: linear-gradient(145deg,var(--world-white),var(--world-cream));
+  color: var(--world-ink); font:inherit; text-align:left; cursor:pointer;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+}
+.world-country:hover { border-color: currentColor; }
+.world-country:active { transform: translateY(1px); }
+.world-country:focus-visible, .world-back:focus-visible { outline: 3px solid #225b83; outline-offset: 2px; }
+.world-flag { display: block; font-size: 1.38rem; line-height: 1.1; }
+.world-country-label { line-height: 1.2; overflow-wrap: anywhere; margin-top: 2px; }
+.world-country-count { margin-top:auto; padding-top:4px; font-size: .78rem; font-weight:700; }
+.world-country .ja, .world-back .ja { font-size: .75rem; }
+.world-back { min-height: 40px; border: 1px solid #d6ccc1; background: #fff9f1; color: #3c3128; font: inherit; font-weight: 750; padding: 8px 13px; border-radius: 10px; cursor:pointer; }
+.world-illustration { position: relative; display: grid; place-items: center; overflow:hidden; background: radial-gradient(ellipse at 45% 26%,var(--world-white),var(--world-cream) 78%); }
+.world-illustration::before { content:""; position:absolute; width:55%; aspect-ratio:1; border-radius:50%; background:var(--world-white); border:1px solid var(--world-edge); box-shadow:0 4px 12px #0001, inset 0 0 0 7px #fff8; }
+.world-food-symbol { position:relative; display:block; font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; font-size:clamp(25px,5vw,56px); line-height:1.1; z-index:1; filter:drop-shadow(0 2px 2px #0002); }
+.world-description { font-size:.83rem; line-height:1.38; margin:1px 0 6px; color:#504b46; }
+.world-tag { color:#703d2b; background:#fff0de; display:inline-flex; align-items:center; gap:5px; width:max-content; font-size:.72rem; font-weight:750; padding:2px 7px; border-radius:99px; }
+.world-tag .ja { font-size:.68rem; }
+.world-food-card .food-name { overflow-wrap: anywhere; }
+/* Keep the extra category horizontally scrollable without widening a phone. */
+@media (max-width:680px) {
+  .app, .layout { grid-template-columns:minmax(0, 1fr); }
+  .topbar-right { min-width:0; flex-wrap:wrap; gap:8px; }
+  .categories, .menu, .order { min-width:0; }
+}
+/* A single fixed-width grid track keeps the header inside portrait tablets. */
+.app { grid-template-columns:minmax(0,1fr); }
+@media (max-width:900px) { .topbar-right { min-width:0; flex-wrap:wrap; gap:8px; } }

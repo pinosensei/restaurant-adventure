@@ -27,6 +27,7 @@ RA.menuView = (function () {
   }
 
   function itemsFor(category) {
+    if (category.countryId) return RA.WORLD.itemsFor(category.countryId);
     var real = (RA.MENU_ITEMS || []).filter(function (item) {
       return item.category === category.id;
     });
@@ -49,20 +50,49 @@ RA.menuView = (function () {
   /* ---------- Category buttons ---------- */
   function renderCategories(container, activeId) {
     container.innerHTML = "";
-    RA.CATEGORIES.forEach(function (cat) {
+    RA.CATEGORIES.concat([RA.WORLD.category]).forEach(function (cat) {
       var btn = el("button", "cat-btn" + (cat.id === activeId ? " active" : ""));
       btn.type = "button";
       btn.setAttribute("data-category", cat.id);
       btn.setAttribute("aria-pressed", cat.id === activeId ? "true" : "false");
 
       var label = el("span", "cat-label");
-      label.appendChild(el("span", "", cat.en));
+      label.appendChild(el("span", "", cat.id === "world" ? "World Menu" : cat.en));
       label.appendChild(el("span", "ja", cat.ja));
       btn.appendChild(label);
       btn.appendChild(el("span", "count", String(cat.count)));
 
       container.appendChild(btn);
     });
+  }
+
+  function renderWorldNav(container, country) {
+    container.replaceChildren();
+    if (country) {
+      var back = el("button", "world-back", "← All countries");
+      back.type = "button";
+      back.setAttribute("data-world-country", "");
+      back.appendChild(el("span", "ja", "すべての国"));
+      container.appendChild(back);
+      return;
+    }
+    var intro = el("p", "world-intro", "Choose a country to see its dishes and desserts.");
+    intro.appendChild(el("span", "ja", "国をえらんで、料理やデザートを見てみよう。"));
+    container.appendChild(intro);
+    var grid = el("div", "world-country-grid");
+    RA.WORLD.countries.forEach(function (c) {
+      var btn = el("button", "world-country world-" + c.theme);
+      btn.type = "button";
+      btn.setAttribute("data-world-country", c.id);
+      var flag = el("span", "world-flag", c.flag);
+      flag.setAttribute("aria-hidden", "true");
+      btn.appendChild(flag);
+      btn.appendChild(el("strong", "world-country-label", c.en));
+      btn.appendChild(el("span", "ja", c.ja));
+      btn.appendChild(el("span", "world-country-count", RA.WORLD.itemsFor(c.id).length + " items"));
+      grid.appendChild(btn);
+    });
+    container.appendChild(grid);
   }
 
   /* ---------- Photo ---------- */
@@ -80,6 +110,23 @@ RA.menuView = (function () {
 
   function renderPhoto(item) {
     var box = el("div", "food-photo");
+    if (item.countryId) {
+      var country = RA.WORLD.countryById[item.countryId];
+      function illustration() {
+        box.classList.add("world-illustration", "world-" + country.theme);
+        var art = el("span", "world-food-symbol", item.icon);
+        art.setAttribute("aria-hidden", "true");
+        box.appendChild(art);
+      }
+      if (item.image) {
+        var worldImage = el("img");
+        worldImage.alt = item.en; worldImage.width = 600; worldImage.height = 450;
+        worldImage.loading = "lazy"; worldImage.decoding = "async";
+        worldImage.onerror = function () { worldImage.remove(); illustration(); };
+        worldImage.src = item.image; box.appendChild(worldImage);
+      } else illustration();
+      return box;
+    }
     if (item.image && !item.placeholder && photosReady(item.category)) {
       var img = document.createElement("img");
       img.src = item.image;
@@ -104,6 +151,7 @@ RA.menuView = (function () {
     var card = el("article", "food-card");
     card.setAttribute("data-id", item.id);
 
+    if (item.countryId) card.classList.add("world-food-card");
     card.appendChild(renderPhoto(item));
 
     var body = el("div", "food-body");
@@ -123,6 +171,14 @@ RA.menuView = (function () {
     speak.appendChild(icon("speaker"));
     nameRow.appendChild(speak);
     body.appendChild(nameRow);
+    if (item.description) {
+      if (item.kind === "dessert") {
+        var tag = el("span", "world-tag", "Dessert");
+        tag.appendChild(el("span", "ja", "デザート"));
+        body.appendChild(tag);
+      }
+      body.appendChild(el("p", "world-description", item.description));
+    }
 
     var bottom = el("div", "food-bottom");
     bottom.appendChild(el("span", "price", formatPrice(item.price)));
@@ -153,6 +209,7 @@ RA.menuView = (function () {
   return {
     renderCategories: renderCategories,
     renderCards: renderCards,
+    renderWorldNav: renderWorldNav,
     formatPrice: formatPrice
   };
 })();

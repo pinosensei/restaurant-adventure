@@ -12,7 +12,9 @@
   var categoryNav = document.getElementById("categoryNav");
   var menuPanel   = document.getElementById("menuPanel");
   var cardGrid    = document.getElementById("cardGrid");
+  var worldNav    = document.getElementById("worldNav");
   var menuTitle   = document.getElementById("menuTitle");
+  menuTitle.tabIndex = -1;
   var menuTitleJa = document.getElementById("menuTitleJa");
   var menuCount   = document.getElementById("menuCount");
   var toastEl     = document.getElementById("toast");
@@ -98,29 +100,43 @@
   }
 
   /* ---------- Categories + cards ---------- */
-  function showCategory(id) {
-    var cat = RA.CATEGORIES.filter(function (c) { return c.id === id; })[0];
+  function showCategory(id, countryId, moveFocus) {
+    var cat = id === RA.WORLD.category.id ? RA.WORLD.category : RA.CATEGORIES.filter(function (c) { return c.id === id; })[0];
+    var country = cat === RA.WORLD.category ? RA.WORLD.countryById[countryId] : null;
     if (!cat) return;
     activeCategoryId = id;
 
     RA.menuView.renderCategories(categoryNav, id);
-    menuTitle.textContent = cat.en;
-    menuTitleJa.textContent = cat.ja;
-    var n = RA.menuView.renderCards(cardGrid, cat);
-    menuCount.textContent = n + " items";
+    menuTitle.textContent = country ? country.flag + " " + country.en : cat.en;
+    menuTitleJa.textContent = country ? country.ja : cat.ja;
+    worldNav.hidden = cat !== RA.WORLD.category;
+    cardGrid.hidden = cat === RA.WORLD.category && !country;
+    if (cat === RA.WORLD.category) {
+      RA.menuView.renderWorldNav(worldNav, country);
+      if (!country) cardGrid.replaceChildren();
+    } else worldNav.replaceChildren();
+    var n = country ? RA.menuView.renderCards(cardGrid, {countryId:country.id}) :
+      cat === RA.WORLD.category ? RA.WORLD.countries.length : RA.menuView.renderCards(cardGrid, cat);
+    menuCount.textContent = n + (cat === RA.WORLD.category && !country ? " countries" : " items");
     menuPanel.scrollTop = 0;
+    if (moveFocus) menuTitle.focus({preventScroll:true});
   }
 
   function findItem(id) {
-    return (RA.MENU_ITEMS || []).filter(function (i) { return i.id === id; })[0];
+    return RA.WORLD.byId[id] || (RA.MENU_ITEMS || []).filter(function (i) { return i.id === id; })[0];
   }
 
   function initMenu() {
     categoryNav.addEventListener("click", function (e) {
       var btn = e.target.closest(".cat-btn");
-      if (btn && btn.getAttribute("data-category") !== activeCategoryId) {
-        showCategory(btn.getAttribute("data-category"));
-      }
+      if (!btn) return;
+      var id = btn.getAttribute("data-category");
+      if (id !== activeCategoryId || id === RA.WORLD.category.id) showCategory(id, null, true);
+    });
+
+    worldNav.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-world-country]");
+      if (btn) showCategory(RA.WORLD.category.id, btn.getAttribute("data-world-country"), true);
     });
 
     cardGrid.addEventListener("click", function (e) {

@@ -5,8 +5,8 @@
 window.RA = window.RA || {};
 
 RA.order = (function () {
-  var index = {};            // id -> menu item
-  (RA.MENU_ITEMS || []).forEach(function (item) { index[item.id] = item; });
+  var index = Object.create(null);            // id -> menu item
+  (RA.MENU_ITEMS || []).concat(RA.WORLD.items).forEach(function (item) { index[item.id] = item; });
 
   var lines = [];            // [{ id, qty }] in the order items were first added
   var listeners = [];
