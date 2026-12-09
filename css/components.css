@@ -733,3 +733,92 @@ body.practice-on .practice-only { display: flex !important; }
 }
 .one-nav .btn { min-height: 56px; }
 .dialog-actions-single { grid-template-columns: 1fr; }
+
+/* Student tablets in landscape: keep three columns and fit three photo rows
+   in the scrolling menu without zooming the page or cropping the dishes. */
+@media (min-width: 800px) and (max-height: 900px) and (orientation: landscape) {
+  .topbar { padding-block: 6px; }
+  .layout { padding-block: 8px; }
+  .menu { padding-bottom: 8px; }
+  .menu-header { margin: 0 2px 8px; }
+  .menu-header h1 { font-size: 22px; line-height: 1.2; }
+  .menu-header .ja, .menu-count { font-size: 14px; }
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .food-card { border-radius: 14px; }
+  .food-card .food-photo {
+    flex: none;
+    aspect-ratio: auto;
+    height: clamp(58px, calc((100vh - 408px) / 3), 148px);
+    height: clamp(58px, calc((100dvh - 408px) / 3), 148px);
+    background-color: var(--beige-light);
+  }
+  .food-card .food-photo img { object-fit: contain; }
+  .photo-placeholder { font-size: 12px; gap: 2px; }
+  .photo-placeholder [data-icon] { font-size: 24px; }
+
+  .food-card .food-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px max-content;
+    grid-template-rows: 1fr auto;
+    align-items: end;
+    gap: 2px 3px;
+    padding: 5px 6px 4px;
+  }
+  .food-card .food-name-row, .food-card .food-bottom { display: contents; }
+  .food-card .food-name-row > div {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    align-self: start;
+    min-width: 0;
+  }
+  .food-card .food-name { font-size: 16px; line-height: 1.15; }
+  .food-card .food-body .ja { font-size: 12px; line-height: 1.2; overflow-wrap: anywhere; }
+  .food-card .food-includes { margin-top: 2px; font-size: 12px; line-height: 1.2; }
+  .food-card .price { grid-column: 1; grid-row: -2; align-self: center; font-size: 15px; }
+  .food-card .speak-btn { grid-column: 2; grid-row: -2; width: 44px; height: 44px; font-size: 17px; }
+  .food-card .add-btn {
+    grid-column: 3;
+    grid-row: -2;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    gap: 3px;
+    padding-inline: 6px;
+    font-size: 14px;
+  }
+  .food-card .speak-btn:focus-visible, .food-card .add-btn:focus-visible { outline-offset: -3px; }
+
+  /* Keep country navigation and the dish descriptions available. */
+  .menu:has(.world-back) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-auto-rows: max-content;
+    align-items: center;
+    gap: 0 8px;
+  }
+  .menu:has(.world-back) .card-grid { grid-column: 1 / -1; }
+  #worldNav:has(.world-back) { margin: 0 0 8px; }
+  #worldNav .world-back { padding: 2px 8px; min-height: 44px; font-size: 13px; }
+  .world-food-card .food-body { grid-template-rows: 1fr auto auto; }
+  .world-food-card:has(.world-tag) .food-body { grid-template-rows: 1fr auto auto auto; }
+  .world-food-card .world-tag, .world-food-card .world-description { grid-column: 1 / -1; }
+  .world-food-card .world-description { margin: 0; font-size: 12px; line-height: 1.2; }
+  .world-food-card .food-photo {
+    height: clamp(48px, calc((100vh - 525px) / 3), 135px);
+    height: clamp(48px, calc((100dvh - 525px) / 3), 135px);
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1100px) and (max-height: 900px) and (orientation: landscape) {
+  .layout { grid-template-columns: clamp(128px, calc(12.5vw + 20px), 148px) minmax(0, 1fr) 210px; gap: 8px; padding-inline: 8px; }
+  .categories { gap: 6px; }
+  .cat-btn { min-height: 48px; gap: 4px; padding: 5px 7px; font-size: 14px; }
+  .cat-btn .ja { white-space: normal; font-size: 11px; }
+  .cat-btn .count { padding: 2px 5px; font-size: 12px; }
+  .food-card .food-name { font-size: 14px; }
+  .food-card .price { font-size: 13px; }
+}
